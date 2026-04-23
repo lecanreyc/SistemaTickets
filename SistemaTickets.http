@@ -1,0 +1,6 @@
+@SistemaTickets_HostAddress = http://localhost:5183
+
+GET {{SistemaTickets_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
