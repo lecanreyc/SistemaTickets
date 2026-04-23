@@ -42,7 +42,7 @@ namespace SistemaTickets.Controllers
 
         //Filtros de acuerdo a parametros
         [HttpGet("filtrar")]
-        [HttpGet("{id:int}")]
+        //[HttpGet("{id:int}")]
         public async Task<IActionResult> Filtrar([FromQuery] TicketFiltroDto param)
         {
             var query = _context.Tickets.AsQueryable();
